@@ -1,5 +1,3 @@
-import { Card } from 'antd';
-
 import Hero from './assets/hero.png';
 import SimpleList from './components/SimpleList';
 
